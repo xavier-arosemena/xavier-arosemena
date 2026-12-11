@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Audare-est-Facere/.github/main/profile/assets/banner.png"
-       alt="Roo+ running as an agentic coding extension inside a code editor." width="1280">
+  <img src="https://raw.githubusercontent.com/Audare-est-Facere/.github/main/profile/banner.png"
+       alt="Agentic coding extension, and other digital solutions." width="1280">
 </div>
 
 15+ years growing SMEs, working around their limitations, connecting them to their ideal client, and empowering their teams to scale.
