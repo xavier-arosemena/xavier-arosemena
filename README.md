@@ -3,7 +3,7 @@
        alt="Agentic coding extension, and other digital solutions." width="1280">
 </div>
 
-15+ years growing SMEs, working around their limitations, connecting them to their ideal client, and empowering their teams to scale.
+15+ years growing SMEs.
 
 I build digital solutions that make your small business, and life, simpler. Based in Barendrecht, the Netherlands, building focused tools for small businesses since 2018.
 
@@ -18,7 +18,7 @@ I build digital solutions that make your small business, and life, simpler. Base
 ## What I build
 
 ### 01 // lead-genie-io
-Your next customers, mapped. A one-time go-to-market strategy built on research data, removing the guessing from growing your customer base.
+Map your customers. A one-time go-to-market strategy built with a methodology + data.
 
 [Visit lead-genie](https://audareestfacere.com/en/lead-genie/)
 
