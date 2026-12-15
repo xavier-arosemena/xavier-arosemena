@@ -27,7 +27,7 @@ Map your customers. A one-time go-to-market strategy built with a methodology + 
 [Visit lead-genie](https://audareestfacere.com/en/lead-genie/)
 
 ### 02 // duke-io
-Daily grants's funds handling, freeing you to work on your mission.
+Daily grants's funds handling, freeing you to focus on your mission.
 
 #NGOs #free-trial
 
@@ -38,22 +38,15 @@ Open-source agentic coding assistant: local-first, bring-your-own-key, no-teleme
 
 #IDE #coding
 
->22k downloads on Open VSX (as of 2026-12-05).
+>22k downloads on Open VSX to 2026-12-05.
 
 [Repository](https://github.com/xavier-arosemena/roo-plus) · [Open VSX](https://open-vsx.org/extension/xavier-arosemena/roo-plus)
 
 ---
 
-## Connect
-
-- Website: [audareestfacere.com](https://audareestfacere.com)
-- Email: [contact@audareestfacere.com](mailto:contact@audareestfacere.com)
-- LinkedIn: [Audare est Facere](https://www.linkedin.com/company/audare-est-facere/)
-- Bluesky: [@audareestfacere](https://bsky.app/profile/audareestfacere.bsky.social)
-- Instagram: [@aef.strategy](https://www.instagram.com/aef.strategy/)
-
-`Barendrecht, NL · KvK 71558020 · BTW NL002501125B59 · founded 2018`
+```
+Barendrecht, NL · KvK 71558020 · BTW NL002501125B59 · founded 2018
+© 2026 Audare est Facere
+```
 
 ---
-
-© 2026 Audare est Facere
