@@ -20,18 +20,21 @@ Based in Barendrecht, the Netherlands.
 
 ### 01 // lead-genie-io
 Map your customers. A one-time go-to-market strategy built with a methodology + data.
+
 #SMEs #gtm
 
 [Visit lead-genie](https://audareestfacere.com/en/lead-genie/)
 
 ### 02 // duke-io
 Daily grants's funds handling, freeing you to work on your mission.
+
 #NGOs #free-trial
 
 [Start free](https://audareestfacere.com/en/duke/)
 
 ### 03 // roo-plus · open source
 Open-source agentic coding assistant: local-first, bring-your-own-key, no-telemetry.
+
 #IDE #coding
 
 >22k downloads on Open VSX (as of 2026-12-05).
