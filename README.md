@@ -6,6 +6,7 @@
 15+ years growing SMEs.
 
 I build solutions that make your small business, and life, simpler.
+
 Based in Barendrecht, the Netherlands.
 
 [![Website](https://img.shields.io/badge/website-audareestfacere.com-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://audareestfacere.com)
