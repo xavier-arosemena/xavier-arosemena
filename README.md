@@ -5,7 +5,8 @@
 
 15+ years growing SMEs.
 
-I build solutions that make your small business, and life, simpler. Based in Barendrecht, the Netherlands, building focused tools for small businesses since 2018.
+I build solutions that make your small business, and life, simpler.
+Based in Barendrecht, the Netherlands.
 
 [![Website](https://img.shields.io/badge/website-audareestfacere.com-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://audareestfacere.com)
 [![Email](https://img.shields.io/badge/email-contact%40audareestfacere.com-10b981?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:contact@audareestfacere.com)
@@ -33,7 +34,7 @@ Daily grants's funds handling, freeing you to work on your mission.
 Open-source agentic coding assistant: local-first, bring-your-own-key, no-telemetry.
 #IDE #coding
 
-|22k downloads on Open VSX (as of 2026-12-05).
+>22k downloads on Open VSX (as of 2026-12-05).
 
 [Repository](https://github.com/xavier-arosemena/roo-plus) · [Open VSX](https://open-vsx.org/extension/xavier-arosemena/roo-plus)
 
